@@ -2,7 +2,7 @@
 
 ## 🚀 Запуск
 
-1. Установи Python 3.10+
+1. Установи Python 3.11
 2. Установи зависимости:
    ```
    pip install -r requirements.txt
